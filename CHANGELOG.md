@@ -4,6 +4,26 @@ All notable changes to the "autopathcomment" extension will be documented in thi
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.0.11](https://github.com/icoretech/autopathcomment/compare/autopathcomment-v0.0.10...autopathcomment-v0.0.11) (2026-12-08)
+
+
+### Dependencies
+
+* bump @azure/msal-node and @azure/identity ([#205](https://github.com/icoretech/autopathcomment/issues/205)) ([67397a2](https://github.com/icoretech/autopathcomment/commit/67397a2b74a4f946869d13346d896342aecbf3c3))
+* bump @biomejs/biome ([#197](https://github.com/icoretech/autopathcomment/issues/197)) ([2e03682](https://github.com/icoretech/autopathcomment/commit/2e036827a1fcf4afc2c1452d15dae0f6f0fbb1ca))
+* bump @biomejs/biome ([#200](https://github.com/icoretech/autopathcomment/issues/200)) ([72840c5](https://github.com/icoretech/autopathcomment/commit/72840c5c54db65cb1dad75ce5e25dce7de0f9d04))
+* bump @biomejs/biome ([#202](https://github.com/icoretech/autopathcomment/issues/202)) ([68f8e5c](https://github.com/icoretech/autopathcomment/commit/68f8e5c6a445154457b2744f29f44b5ffd742bc6))
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#207](https://github.com/icoretech/autopathcomment/issues/207)) ([97520ca](https://github.com/icoretech/autopathcomment/commit/97520ca55fb2e66ab9cbd693adf2b66d4c760a97))
+* bump npm-run-all2 from 9.0.3 to 9.0.4 in the all-minor-patch group ([#195](https://github.com/icoretech/autopathcomment/issues/195)) ([c0a84aa](https://github.com/icoretech/autopathcomment/commit/c0a84aa5b4e434ea492c0eb5bc2c514821bb74af))
+* bump npm-run-all2 from 9.0.4 to 9.1.0 in the all-minor-patch group ([#203](https://github.com/icoretech/autopathcomment/issues/203)) ([346cdfa](https://github.com/icoretech/autopathcomment/commit/346cdfac9064e8df5f3143f76f7dee82551b6dde))
+* bump serialize-javascript from 7.1.2 to 7.1.4 ([#196](https://github.com/icoretech/autopathcomment/issues/196)) ([2c37195](https://github.com/icoretech/autopathcomment/commit/2c37195dfb01f833631020c4c97b8ab2b92f286e))
+* bump the all-minor-patch group with 2 updates ([#199](https://github.com/icoretech/autopathcomment/issues/199)) ([30a9ad9](https://github.com/icoretech/autopathcomment/commit/30a9ad9253a3379144ffbee3232877a72c65ab76))
+* bump the all-minor-patch group with 2 updates ([#204](https://github.com/icoretech/autopathcomment/issues/204)) ([24191ed](https://github.com/icoretech/autopathcomment/commit/24191ed54b698dda83520eeb2a61b47c9cce74d6))
+* bump the all-minor-patch group with 2 updates ([#206](https://github.com/icoretech/autopathcomment/issues/206)) ([5a29897](https://github.com/icoretech/autopathcomment/commit/5a298975ff3943c71fa1464da83b28a1d2b20d35))
+* bump the all-minor-patch group with 3 updates ([#201](https://github.com/icoretech/autopathcomment/issues/201)) ([6e03114](https://github.com/icoretech/autopathcomment/commit/6e03114a14976722330e534d6d099d6bdab667a4))
+* bump the all-minor-patch group with 4 updates ([#198](https://github.com/icoretech/autopathcomment/issues/198)) ([2010334](https://github.com/icoretech/autopathcomment/commit/201033412b1ceee8446d1997cbd8f2a381a1f60b))
+* update extension tooling and CI dependencies ([48d2b16](https://github.com/icoretech/autopathcomment/commit/48d2b165ca7e654618750244840578018e4b45de))
+
 ## [0.0.10](https://github.com/icoretech/autopathcomment/compare/autopathcomment-v0.0.9...autopathcomment-v0.0.10) (2026-10-21)
 
 
