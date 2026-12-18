@@ -86,7 +86,7 @@ jobs:
           path: ${{ steps.vars.outputs.file }}
 
       - name: Upload VSIX to GitHub Release
-        uses: softprops/action-gh-release@v3.0.5
+        uses: softprops/action-gh-release@v3.0.6
         with:
           tag_name: ${{ env.RELEASE_TAG }}
           files: ${{ steps.vars.outputs.file }}
